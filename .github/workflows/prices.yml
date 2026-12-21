@@ -1,0 +1,59 @@
+# Daily job: build the national catalog and per-branch price files (tools/prices) and publish
+# them on GitHub Pages, where the app downloads them. See docs/PRICES_SETUP.md.
+#
+# Free only in a PUBLIC repository (Actions minutes on public repos are free; Pages on a private
+# repo needs a paid plan). It does nothing until the repository variable PRICES_PUBLISH is set
+# to "true", so a copy of this file in a private repo never runs or uses minutes.
+
+name: Prices
+
+on:
+  schedule:
+    # 04:30 UTC = 06:30 Israel in winter, 07:30 in summer. Chains must publish the full files
+    # before their branches open, so they are there by then.
+    - cron: "30 4 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+# Never two runs at once; a new run waits for the one in progress instead of cancelling it.
+concurrency:
+  group: prices
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: vars.PRICES_PUBLISH == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Unit tests
+        working-directory: tools/prices
+        run: python3 -I -m unittest
+
+      - name: Build price files
+        run: python3 -I tools/prices/run.py --out site
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+          retention-days: 3
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
