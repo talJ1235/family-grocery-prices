@@ -1,0 +1,84 @@
+<Root>
+  <ChainID>7290696200003</ChainID>
+  <SubChainID>001</SubChainID>
+  <StoreID>001</StoreID>
+  <BikoretNo>0</BikoretNo>
+  <Items>
+    <Item>
+      <PriceUpdateTime>2018-08-07T07:17:54.000</PriceUpdateTime>
+      <ItemCode>142</ItemCode>
+      <LastSaleDateTime>2026-12-13T13:46:52.000</LastSaleDateTime>
+      <ItemType>0</ItemType>
+      <ItemName>פיתה ידעאי ציון</ItemName>
+      <ManufactureName />
+      <ManufactureCountry />
+      <ManufactureItemDescription />
+      <UnitQty />
+      <Quantity />
+      <UnitOfMeasure />
+      <bIsWeighted>0</bIsWeighted>
+      <QtyInPackage>1</QtyInPackage>
+      <ItemPrice>1.5</ItemPrice>
+      <UnitOfMeasurePrice>1.5</UnitOfMeasurePrice>
+      <AllowDiscount>0</AllowDiscount>
+      <ItemStatus />
+    </Item>
+    <Item>
+      <PriceUpdateTime>2025-10-08T18:56:06.000</PriceUpdateTime>
+      <ItemCode>501</ItemCode>
+      <LastSaleDateTime>2026-10-21T15:27:05.000</LastSaleDateTime>
+      <ItemType>0</ItemType>
+      <ItemName>ראש קוקוס תוצרת סרי לנקה</ItemName>
+      <ManufactureName />
+      <ManufactureCountry />
+      <ManufactureItemDescription />
+      <UnitQty />
+      <Quantity />
+      <UnitOfMeasure />
+      <bIsWeighted>0</bIsWeighted>
+      <QtyInPackage>1</QtyInPackage>
+      <ItemPrice>10.9</ItemPrice>
+      <UnitOfMeasurePrice>10.9</UnitOfMeasurePrice>
+      <AllowDiscount>0</AllowDiscount>
+      <ItemStatus />
+    </Item>
+    <Item>
+      <PriceUpdateTime>2026-07-05T14:36:38.000</PriceUpdateTime>
+      <ItemCode>5711953103285</ItemCode>
+      <LastSaleDateTime>2026-12-09T12:52:12.000</LastSaleDateTime>
+      <ItemType>1</ItemType>
+      <ItemName>פטינה בסגנון פטה מעודנת</ItemName>
+      <ManufactureName>ארלה פודס אמבה</ManufactureName>
+      <ManufactureCountry>DK</ManufactureCountry>
+      <ManufactureItemDescription>פטינה ארלה בסגנון פטה מעודנת 21% שומן</ManufactureItemDescription>
+      <UnitQty>גרם</UnitQty>
+      <Quantity>1000</Quantity>
+      <UnitOfMeasure>גרם 100</UnitOfMeasure>
+      <bIsWeighted>1</bIsWeighted>
+      <QtyInPackage>1</QtyInPackage>
+      <ItemPrice>42</ItemPrice>
+      <UnitOfMeasurePrice>4.2</UnitOfMeasurePrice>
+      <AllowDiscount>0</AllowDiscount>
+      <ItemStatus />
+    </Item>
+    <Item>
+      <PriceUpdateTime>2024-12-11T11:18:20.000</PriceUpdateTime>
+      <ItemCode>7290000318530</ItemCode>
+      <LastSaleDateTime>2026-10-11T11:36:44.000</LastSaleDateTime>
+      <ItemType>1</ItemType>
+      <ItemName>רוסטביף ק"ג</ItemName>
+      <ManufactureName>יחיעם</ManufactureName>
+      <ManufactureCountry>IL</ManufactureCountry>
+      <ManufactureItemDescription>רוסטביף ק"ג מעדנייה</ManufactureItemDescription>
+      <UnitQty>גרם</UnitQty>
+      <Quantity>1000</Quantity>
+      <UnitOfMeasure>גרם 100</UnitOfMeasure>
+      <bIsWeighted>1</bIsWeighted>
+      <QtyInPackage>1</QtyInPackage>
+      <ItemPrice>129</ItemPrice>
+      <UnitOfMeasurePrice>12.9</UnitOfMeasurePrice>
+      <AllowDiscount>0</AllowDiscount>
+      <ItemStatus />
+    </Item>
+  </Items>
+</Root>

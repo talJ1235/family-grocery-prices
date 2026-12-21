@@ -1,0 +1,22 @@
+Trimmed excerpts of real published price-transparency files, downloaded 2026-12-20 from the
+chains' public pages (no login). Only the first few stores / items / promotions are kept; the
+structure, element names, encodings and byte-order marks are exactly as published.
+
+shufersal_stores.xml      Stores7290027600007-000-20261220-020.gz          UTF-8 with BOM, <Chain> root
+shufersal_pricefull.xml   PriceFull7290027600007-001-001-20261220-030000.gz
+shufersal_promofull.xml   PromoFull7290027600007-001-001-20261220-...gz
+shufersal_listing.html    https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=2
+                          (table only; the download signature replaced by "REMOVED")
+  files from https://prices.shufersal.co.il/ (links to pricesprodpublic.blob.core.windows.net)
+
+carrefour_stores.xml      Stores7290055700007-000-20261220-000100.xml      UTF-16LE with BOM, not gzipped
+carrefour_pricefull.xml   PriceFull7290055700007-001-002-20261220-051000.gz
+carrefour_promofull.xml   PromoFull7290055700007-001-002-20261220-051141.gz
+carrefour_index.html      https://prices.carrefour.co.il/ (inline script only, three entries)
+  files from https://prices.carrefour.co.il/20261220/<name>
+
+victory_stores.xml        Stores7290696200003-000-20261220060101-060101.gz  SubChainId / ZipCode casing
+victory_pricefull.xml     PriceFull7290696200003-001-001-20261220-052717.gz (2 internal codes + 2 barcodes)
+victory_promofull.xml     PromoFull7290696200003-001-001-20261220-052736.gz
+laib_getfiles.json        https://laibcatalog.co.il/webapi/api/getfiles?edi=7290696200003 (four entries)
+  files from https://laibcatalog.co.il/webapi/7290696200003/<name>

@@ -1,0 +1,65 @@
+﻿<Root>
+  <ChainID>7290055700007</ChainID>
+  <SubChainID>001</SubChainID>
+  <StoreID>002</StoreID>
+  <BikoretNo>1</BikoretNo>
+  <Items>
+    <Item>
+      <PriceUpdateTime>2026-03-10T12:50:24.000</PriceUpdateTime>
+      <ItemCode>7290017105383</ItemCode>
+      <LastSaleDateTime>2026-10-04T17:48:39.000</LastSaleDateTime>
+      <ItemType>1</ItemType>
+      <ItemName>גרעיני תירס מתוק ליל</ItemName>
+      <ManufactureName>זנלכל</ManufactureName>
+      <ManufactureCountry>ישראל</ManufactureCountry>
+      <ManufactureItemDescription>גרעיני תירס מתוק ליל</ManufactureItemDescription>
+      <UnitQty>גרם</UnitQty>
+      <Quantity>600.00</Quantity>
+      <UnitOfMeasure>100 גרם</UnitOfMeasure>
+      <bIsWeighted>0</bIsWeighted>
+      <QtyInPackage>לא ידוע</QtyInPackage>
+      <ItemPrice>16.90</ItemPrice>
+      <UnitOfMeasurePrice>2.82</UnitOfMeasurePrice>
+      <AllowDiscount>1</AllowDiscount>
+      <ItemStatus/>
+    </Item>
+    <Item>
+      <PriceUpdateTime>2025-10-23T13:58:36.000</PriceUpdateTime>
+      <ItemCode>7290018359556</ItemCode>
+      <LastSaleDateTime>2026-12-13T16:46:11.000</LastSaleDateTime>
+      <ItemType>1</ItemType>
+      <ItemName>תירס מהשדה יכין 400</ItemName>
+      <ManufactureName>זנלכל בע"מ</ManufactureName>
+      <ManufactureCountry>ישראל</ManufactureCountry>
+      <ManufactureItemDescription>תירס מהשדה יכין 400</ManufactureItemDescription>
+      <UnitQty>גרם</UnitQty>
+      <Quantity>400.00</Quantity>
+      <UnitOfMeasure>100 גרם</UnitOfMeasure>
+      <bIsWeighted>0</bIsWeighted>
+      <QtyInPackage>לא ידוע</QtyInPackage>
+      <ItemPrice>9.10</ItemPrice>
+      <UnitOfMeasurePrice>2.27</UnitOfMeasurePrice>
+      <AllowDiscount>1</AllowDiscount>
+      <ItemStatus/>
+    </Item>
+    <Item>
+      <PriceUpdateTime>2025-10-19T15:46:52.000</PriceUpdateTime>
+      <ItemCode>5024546366609</ItemCode>
+      <LastSaleDateTime>2026-10-22T11:53:49.000</LastSaleDateTime>
+      <ItemType>1</ItemType>
+      <ItemName>וויסקי לאודרס 700מל</ItemName>
+      <ManufactureName>מקדוף אינטרנשנל דיסט</ManufactureName>
+      <ManufactureCountry>בריטניה</ManufactureCountry>
+      <ManufactureItemDescription>וויסקי לאודרס 700מל</ManufactureItemDescription>
+      <UnitQty>מיליליטר</UnitQty>
+      <Quantity>700.00</Quantity>
+      <UnitOfMeasure>100 מיליליטר</UnitOfMeasure>
+      <bIsWeighted>0</bIsWeighted>
+      <QtyInPackage>לא ידוע</QtyInPackage>
+      <ItemPrice>105.20</ItemPrice>
+      <UnitOfMeasurePrice>15.03</UnitOfMeasurePrice>
+      <AllowDiscount>1</AllowDiscount>
+      <ItemStatus/>
+    </Item>
+  </Items>
+</Root>
